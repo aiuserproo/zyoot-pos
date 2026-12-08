@@ -24,7 +24,6 @@ jq --arg now "$(date -u +%Y-%m-%dT%H:%M:%SZ)" '
       size: $setup.size,
       msi: ($msi.browser_download_url // null),
       msiSize: ($msi.size // null),
-      notes: (.body // ""),
       published: .published_at
     }
 ' "$tmp" > "$out"
