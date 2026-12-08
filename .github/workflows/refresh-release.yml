@@ -1,0 +1,28 @@
+name: refresh release snapshot
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh data/release.json from the release feed
+        run: ./scripts/refresh-release.sh
+      - name: Commit if it changed
+        run: |
+          if git diff --quiet -- data/release.json; then
+            echo "لا تغيير"
+            exit 0
+          fi
+          git config user.name "release-snapshot-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/release.json
+          git commit -m "تحديث نسخة بيانات آخر إصدار"
+          git push
