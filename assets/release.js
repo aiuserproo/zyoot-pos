@@ -29,10 +29,7 @@
     facts: document.getElementById("facts"),
     msiRow: document.getElementById("msiRow"),
     msi: document.getElementById("msi"),
-    msiSize: document.getElementById("msiSize"),
-    notes: document.getElementById("notes"),
-    notesVer: document.getElementById("notesVer"),
-    notesBody: document.getElementById("notesBody")
+    msiSize: document.getElementById("msiSize")
   };
 
   function fetchJSON(url) {
@@ -63,7 +60,6 @@
     return {
       version: String(j.version).replace(/^v/i, ""),
       url: p.url,
-      notes: cleanNotes(j.notes || ""),
       published: j.pub_date || null
     };
   }
@@ -82,7 +78,6 @@
       size: setup.size,
       msi: msi ? msi.browser_download_url : null,
       msiSize: msi ? msi.size : null,
-      notes: cleanNotes(j.body || ""),
       published: j.published_at || null
     };
   }
@@ -99,19 +94,8 @@
       size: j.size || null,
       msi: j.msi || null,
       msiSize: j.msiSize || null,
-      notes: j.notes || "",
       published: j.published || null
     };
-  }
-
-  function cleanNotes(text) {
-    return String(text)
-      .replace(/^\s*تحديث جديد\s*[:：]\s*/, "")
-      .replace(/^#{1,6}\s*/gm, "")
-      .replace(/\*\*|__|`/g, "")
-      .replace(/^\s*[-*]\s+/gm, "· ")
-      .replace(/\r/g, "")
-      .trim();
   }
 
   /* ---- تنسيق ---- */
@@ -163,14 +147,6 @@
       show(el.msiRow, true);
     }
 
-    if (data.notes && el.notes && el.notesBody) {
-      el.notesVer.textContent = data.version;
-      el.notesBody.textContent = data.notes.length > 320
-        ? data.notes.slice(0, 320).replace(/\s+\S*$/, "") + "…"
-        : data.notes;
-      show(el.notes, true);
-    }
-
     setStructuredVersion(data.version);
   }
 
@@ -179,7 +155,6 @@
     show(el.verChip, false);
     show(el.facts, false);
     show(el.msiRow, false);
-    show(el.notes, false);
   }
 
   function setStructuredVersion(version) {
@@ -231,7 +206,6 @@
             size: api.size,
             msi: api.msi,
             msiSize: api.msiSize,
-            notes: feed.notes || api.notes,
             published: feed.published || api.published
           };
         }, function () { return feed; });

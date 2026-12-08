@@ -406,6 +406,30 @@ img { max-width: 100%; display: block; }
 .strip__item { display: inline-flex; align-items: center; gap: 9px; }
 .strip__item svg { width: 19px; height: 19px; color: #8fc9bf; flex: none; }
 
+/* ---------- what's new ---------- */
+
+.whatsnew { background: var(--paper); border-bottom: 1px solid var(--line); }
+.whatsnew__in {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-block: 16px;
+  flex-wrap: wrap;
+}
+.whatsnew__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13.5px;
+  font-weight: 800;
+  color: #8a4d12;
+  background: var(--orange-soft);
+  border-radius: 999px;
+  padding: 5px 13px;
+  white-space: nowrap;
+}
+.whatsnew p { font-size: 16.5px; color: var(--ink-soft); line-height: 1.75; }
+
 /* ---------- sections ---------- */
 
 .section { padding-block: 84px; }
@@ -573,21 +597,6 @@ figure.frame figcaption span::before {
   color: var(--muted);
   line-height: 1.85;
 }
-
-/* release notes */
-
-.notes {
-  margin-top: 18px;
-  background: #f6f3ea;
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 16px 20px;
-  font-size: 16px;
-  line-height: 1.85;
-  color: var(--ink-soft);
-}
-.notes[hidden] { display: none; }
-.notes strong { color: var(--teal); }
 
 /* contact band */
 
