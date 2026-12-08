@@ -644,8 +644,9 @@ figure.frame figcaption span::before {
 /* ---------- صفحات الخصوصية والشروط ---------- */
 
 .legal {
-  max-width: 760px;
+  max-width: 800px;
   margin-inline: auto;
+  padding-inline: 20px;
   padding-block: 54px 78px;
 }
 .legal h1 {
@@ -676,6 +677,7 @@ figure.frame figcaption span::before {
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 3px;
+  overflow-wrap: anywhere;
 }
 .legal a:hover { color: var(--orange); }
 .legal__back {
