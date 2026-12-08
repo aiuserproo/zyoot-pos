@@ -124,7 +124,8 @@
     if (!data || !data.version) return;
 
     if (el.dl) {
-      el.dl.href = data.url || RELEASES_PAGE;
+      /* الزرار بيروح لصفحة آخر إصدار، مش لملف تثبيت ثابت: كده يفضل صح مع كل نسخة */
+      el.dl.href = RELEASES_PAGE;
       el.dl.setAttribute("rel", "noopener");
     }
     if (el.ver) el.ver.textContent = data.version;
