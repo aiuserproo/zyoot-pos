@@ -117,13 +117,17 @@
             <span class="window__dot"></span><span class="window__dot"></span><span class="window__dot"></span>
             <span class="window__title">برنامج زيوت · إدارة المحل</span>
           </div>
-          <div class="shot shot--empty" id="heroShot">
-            <div class="shot__ph">
-              شاشة البيع في البرنامج
-              <span>لقطة من محل تجريبي</span>
+          <a class="shot-link" href="assets/img/shot-sell.png" target="_blank" rel="noopener" aria-label="تكبير صورة شاشة البيع">
+            <div class="shot">
+              <img src="assets/img/shot-sell.png"
+                   srcset="assets/img/shot-sell-720.png 720w, assets/img/shot-sell.png 1440w"
+                   sizes="(max-width: 1000px) 92vw, 540px" width="1440" height="900"
+                   alt="شاشة البيع في برنامج زيوت: فاتورة فيها أكتر من صنف، وملخص الفاتورة، وأصناف سريعة، ببيانات محل تجريبي"
+                   fetchpriority="high">
             </div>
-          </div>
+          </a>
         </div>
+        <figcaption>لقطة من محل تجريبي ببيانات وهمية</figcaption>
       </figure>
     </div>
   </section>
@@ -203,43 +207,63 @@
 
       <div class="shots">
         <figure class="frame">
-          <div class="window">
-            <div class="window__bar" aria-hidden="true"><span class="window__dot"></span><span class="window__dot"></span><span class="window__dot"></span><span class="window__title">شاشة البيع</span></div>
-            <div class="shot shot--empty" data-shot="sell">
-              <div class="shot__ph">شاشة البيع<span>محل تجريبي</span></div>
+          <a class="shot-link" href="assets/img/shot-sell.png" target="_blank" rel="noopener" aria-label="تكبير صورة شاشة البيع">
+            <div class="window">
+              <div class="window__bar" aria-hidden="true"><span class="window__dot"></span><span class="window__dot"></span><span class="window__dot"></span><span class="window__title">شاشة البيع</span></div>
+              <div class="shot">
+                <img src="assets/img/shot-sell.png"
+                     srcset="assets/img/shot-sell-720.png 720w, assets/img/shot-sell.png 1440w"
+                     sizes="(max-width: 720px) 90vw, 45vw" width="1440" height="900" loading="lazy"
+                     alt="شاشة البيع: فاتورة بيع فيها تلات أصناف، وملخص الفاتورة على جنب، وأصناف سريعة تحت">
+              </div>
             </div>
-          </div>
+          </a>
           <figcaption>شاشة البيع <span>فاتورة فيها أكتر من صنف</span></figcaption>
         </figure>
 
-          <figure class="frame">
+        <figure class="frame">
+          <a class="shot-link" href="assets/img/shot-products.png" target="_blank" rel="noopener" aria-label="تكبير صورة الأصناف والمخزون">
             <div class="window">
               <div class="window__bar" aria-hidden="true"><span class="window__dot"></span><span class="window__dot"></span><span class="window__dot"></span><span class="window__title">الأصناف والمخزون</span></div>
-              <div class="shot shot--empty" data-shot="stock">
-                <div class="shot__ph">الأصناف والمخزون<span>محل تجريبي</span></div>
+              <div class="shot">
+                <img src="assets/img/shot-products.png"
+                     srcset="assets/img/shot-products-720.png 720w, assets/img/shot-products.png 1440w"
+                     sizes="(max-width: 720px) 90vw, 45vw" width="1440" height="900" loading="lazy"
+                     alt="شاشة الأصناف: جدول بالكود والصنف والحجم وسعر البيع وسعر الشراء والرصيد وقيمة المخزون">
               </div>
             </div>
-            <figcaption>الأصناف والمخزون <span>كميات وأسعار</span></figcaption>
-          </figure>
-
-          <figure class="frame">
-            <div class="window">
-              <div class="window__bar" aria-hidden="true"><span class="window__dot"></span><span class="window__dot"></span><span class="window__dot"></span><span class="window__title">العملاء</span></div>
-              <div class="shot shot--empty" data-shot="customers">
-                <div class="shot__ph">العملاء وكشف الحساب<span>محل تجريبي</span></div>
-              </div>
-            </div>
-            <figcaption>العملاء وكشف الحساب <span>الأرصدة والدفعات</span></figcaption>
-          </figure>
+          </a>
+          <figcaption>الأصناف والمخزون <span>كميات وأسعار</span></figcaption>
+        </figure>
 
         <figure class="frame">
-          <div class="window">
-            <div class="window__bar" aria-hidden="true"><span class="window__dot"></span><span class="window__dot"></span><span class="window__dot"></span><span class="window__title">التقارير</span></div>
-            <div class="shot shot--empty" data-shot="reports">
-              <div class="shot__ph">التقارير والأرباح<span>محل تجريبي</span></div>
+          <a class="shot-link" href="assets/img/shot-customers.png" target="_blank" rel="noopener" aria-label="تكبير صورة العملاء وكشف الحساب">
+            <div class="window">
+              <div class="window__bar" aria-hidden="true"><span class="window__dot"></span><span class="window__dot"></span><span class="window__dot"></span><span class="window__title">العملاء</span></div>
+              <div class="shot">
+                <img src="assets/img/shot-customers.png"
+                     srcset="assets/img/shot-customers-720.png 720w, assets/img/shot-customers.png 1440w"
+                     sizes="(max-width: 720px) 90vw, 45vw" width="1440" height="900" loading="lazy"
+                     alt="شاشة العملاء: قايمة العملاء وأرصدتهم وحالتهم، وجنبها كشف حساب عميل بالحركات والدفعات">
+              </div>
             </div>
-          </div>
-          <figcaption>التقارير والأرباح <span>مبيعات وأرباح الشهر</span></figcaption>
+          </a>
+          <figcaption>العملاء وكشف الحساب <span>الأرصدة والدفعات</span></figcaption>
+        </figure>
+
+        <figure class="frame">
+          <a class="shot-link" href="assets/img/shot-profit.png" target="_blank" rel="noopener" aria-label="تكبير صورة الأرباح والخسائر">
+            <div class="window">
+              <div class="window__bar" aria-hidden="true"><span class="window__dot"></span><span class="window__dot"></span><span class="window__dot"></span><span class="window__title">الأرباح والخسائر</span></div>
+              <div class="shot">
+                <img src="assets/img/shot-profit.png"
+                     srcset="assets/img/shot-profit-720.png 720w, assets/img/shot-profit.png 1440w"
+                     sizes="(max-width: 720px) 90vw, 45vw" width="1440" height="900" loading="lazy"
+                     alt="شاشة الأرباح والخسائر: إيرادات المبيعات وتكلفتها ومجمل الربح والمصروفات وصافي الربح، وربح كل صنف">
+              </div>
+            </div>
+          </a>
+          <figcaption>الأرباح والخسائر <span>صافي ربح الشهر</span></figcaption>
         </figure>
       </div>
     </div>

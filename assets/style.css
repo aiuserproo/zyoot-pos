@@ -373,20 +373,19 @@ img { max-width: 100%; display: block; }
 }
 .shot img { width: 100%; height: 100%; object-fit: cover; }
 
-.shot--empty {
-  background:
-    repeating-linear-gradient(135deg, rgba(12, 74, 69, 0.05) 0 12px, rgba(12, 74, 69, 0.02) 12px 24px),
-    #f6f3ea;
+.shot img { display: block; }
+
+.shot-link {
+  display: block;
+  -webkit-tap-highlight-color: transparent;
+  text-decoration: none;
 }
-.shot__ph {
-  text-align: center;
-  color: #8d948f;
-  font-size: 15px;
-  font-weight: 700;
-  line-height: 1.8;
-  padding: 24px;
+.shot-link .window { transition: transform .18s ease, box-shadow .18s ease; }
+.shot-link:hover .window {
+  transform: translateY(-2px);
+  box-shadow: 0 34px 74px -44px rgba(9, 55, 51, 0.6);
 }
-.shot__ph span { display: block; font-size: 13px; font-weight: 600; color: #a3a9a3; }
+.shot-link:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; border-radius: 16px; }
 
 /* ---------- trust strip ---------- */
 
@@ -656,9 +655,26 @@ figure.frame figcaption span::before {
 @media (max-width: 720px) {
   body { font-size: 17px; }
   .wrap { padding-inline: 18px; }
-  .section { padding-block: 56px; }
-  .features { grid-template-columns: 1fr; }
-  .shots { grid-template-columns: 1fr; }
+  .section { padding-block: 44px; }
+  .section__head { margin-bottom: 26px; }
+  .features { grid-template-columns: 1fr; gap: 12px; }
+  .feature {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    column-gap: 12px;
+    padding: 16px 16px 18px;
+  }
+  .feature__icon { width: 38px; height: 38px; margin-bottom: 0; border-radius: 11px; }
+  .feature__icon svg { width: 19px; height: 19px; }
+  .feature h3 { font-size: 18.5px; margin-bottom: 0; }
+  .feature p { grid-column: 1 / -1; margin-top: 8px; font-size: 16px; line-height: 1.75; }
+  .shots { grid-template-columns: 1fr; gap: 20px; }
+  .window__bar { height: 34px; padding-inline: 12px; }
+  .window__title { font-size: 12px; }
+  figure.frame figcaption { margin-top: 9px; font-size: 15px; }
+  .steps { gap: 24px; }
+  .whatsnew__in { padding-block: 14px; gap: 8px; }
   .dl-card { padding: 18px; }
   .btn { font-size: 18px; min-height: 54px; }
   .contact__in { flex-direction: column; align-items: flex-start; }
