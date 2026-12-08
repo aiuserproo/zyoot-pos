@@ -641,6 +641,65 @@ figure.frame figcaption span::before {
 .site-foot strong { color: var(--ink); }
 .site-foot a { font-weight: 700; }
 
+/* ---------- صفحات الخصوصية والشروط ---------- */
+
+.legal {
+  max-width: 760px;
+  margin-inline: auto;
+  padding-block: 54px 78px;
+}
+.legal h1 {
+  font-size: clamp(26px, 3.6vw, 38px);
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+.legal__meta {
+  color: var(--muted);
+  font-size: 14.5px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.legal h2 {
+  font-size: 20.5px;
+  margin-top: 34px;
+  margin-bottom: 10px;
+  color: var(--teal);
+}
+.legal p {
+  font-size: 17px;
+  line-height: 1.95;
+  color: var(--ink-soft);
+  margin-top: 10px;
+}
+.legal a {
+  color: var(--teal);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.legal a:hover { color: var(--orange); }
+.legal__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 40px;
+  font-weight: 700;
+  color: var(--teal);
+  text-decoration: none;
+}
+.legal__back:hover { color: var(--orange); text-decoration: none; }
+.legal__back svg { flex: none; }
+
+.site-foot__links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.site-foot__links a { color: var(--ink-soft); }
+.site-foot__links a:hover { color: var(--teal); }
+
+@media (max-width: 720px) {
+  .legal { padding-block: 34px 56px; }
+  .legal h2 { font-size: 19px; margin-top: 28px; }
+  .legal p { font-size: 16.5px; line-height: 1.9; }
+}
+
 /* ---------- responsive ---------- */
 
 @media (max-width: 1000px) {
